@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Copa FIFA Escolar</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar" aria-label="Topo do sistema">
+        <button class="brand" type="button" data-action="home" aria-label="Ir para a tela inicial">
+          <span class="brand-badge">&#127942;</span>
+          <span>
+            <strong>Copa FIFA Escolar</strong>
+            <small>Chaveamento mata-mata</small>
+          </span>
+        </button>
+
+        <button class="top-reset hidden" id="resetButton" type="button" data-action="reset">
+          Reiniciar campeonato
+        </button>
+      </header>
+
+      <main id="app" class="app" aria-live="polite"></main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
